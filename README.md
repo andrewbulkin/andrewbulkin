@@ -5,6 +5,6 @@ I like the math behind the models as much as the code.
 
 **Data analysis:** took part in DANO, the Data Analysis National Olympiad
 
-**Tools:** Python, PyTorch, pandas, scikit-learn
+**Tools:** Python, PyTorch, pandas, numpy, scikit-learn
 
 **Contact:** [Telegram](https://t.me/andrew_bulkin)
